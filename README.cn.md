@@ -30,8 +30,8 @@ x install esbuild
 
 评分最低的几项:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
@@ -47,22 +47,22 @@ x install esbuild
 
 ## 流行度
 
-- **Star**: 40,212 · **Fork**: 1,556 · **开放 issue**: 3,960 · **贡献者**: 127
+- **Star**: 40,213 · **Fork**: 1,547 · **开放 issue**: 3,979 · **贡献者**: 127
 
 ## 累计统计
 
-- **发布数**: 315 · **已合并 PR**: 263 · **开放 PR**: 111 · **已关闭 issue**: 3384 · **开放 issue**: 576 · **提交数**: 4478
+- **发布数**: 315 · **已合并 PR**: 263 · **开放 PR**: 130 · **已关闭 issue**: 3384 · **开放 issue**: 595 · **提交数**: 4478
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 31 | 4 | 20 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 40 | 4 | 29 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 44 | 5 | 33 | 0 |
-| last180d | 2026-06-02 | 2 | 3 | 58 | 20 | 50 | 0 |
-| 360d | 2025-12-04 | 8 | 9 | 66 | 62 | 77 | 0 |
-| last720d | 2024-12-09 | 26 | 29 | 77 | 271 | 157 | 306 |
+| 30d | 2026-10-31 | 0 | 0 | 50 | 4 | 38 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 59 | 4 | 46 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 63 | 5 | 51 | 0 |
+| last180d | 2026-06-03 | 2 | 3 | 77 | 20 | 69 | 40 |
+| 360d | 2025-12-05 | 8 | 9 | 85 | 62 | 95 | 117 |
+| last720d | 2024-12-10 | 26 | 29 | 96 | 271 | 176 | 306 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ esbuild 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:26:45Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:00:34Z._

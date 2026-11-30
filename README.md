@@ -30,8 +30,8 @@ Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,212 · **Forks**: 1,556 · **Open issues**: 3,960 · **Contributors**: 127
+- **Stars**: 40,213 · **Forks**: 1,547 · **Open issues**: 3,979 · **Contributors**: 127
 
 ## Totals (cumulative)
 
-- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 111 · **Closed issues**: 3384 · **Open issues**: 576 · **Commits**: 4478
+- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 130 · **Closed issues**: 3384 · **Open issues**: 595 · **Commits**: 4478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 31 | 4 | 20 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 40 | 4 | 29 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 44 | 5 | 33 | 0 |
-| last180d | 2026-06-02 | 2 | 3 | 58 | 20 | 50 | 0 |
-| 360d | 2025-12-04 | 8 | 9 | 66 | 62 | 77 | 0 |
-| last720d | 2024-12-09 | 26 | 29 | 77 | 271 | 157 | 306 |
+| 30d | 2026-10-31 | 0 | 0 | 50 | 4 | 38 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 59 | 4 | 46 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 63 | 5 | 51 | 0 |
+| last180d | 2026-06-03 | 2 | 3 | 77 | 20 | 69 | 40 |
+| 360d | 2025-12-05 | 8 | 9 | 85 | 62 | 95 | 117 |
+| last720d | 2024-12-10 | 26 | 29 | 96 | 271 | 176 | 306 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for esbuild lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:26:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:00:33Z._
