@@ -1,31 +1,64 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: nix_stable_24_11
+  srcname: esbuild_netlify
+  visiblename: esbuild
+  version: 0.14.39
+  origversion: null
+  status: legacy
+  summary: Fork of esbuild maintained by netlify
+  maintainers:
+    - nixpkgs@roberthensing.nl
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: esbuild
+  visiblename: esbuild
+  version: 0.25.4
+  origversion: null
+  status: outdated
+  summary: Extremely fast JavaScript bundler
+  maintainers:
+    - lars.jellema@gmail.com
+    - i@undefined.moe
+    - ivan@ludios.org
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: esbuild_netlify
+  visiblename: esbuild
+  version: 0.14.39
+  origversion: null
+  status: legacy
+  summary: Fork of esbuild maintained by netlify
+  maintainers:
+    - nixpkgs@roberthensing.nl
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
   srcname: esbuild
   binname: esbuild
   visiblename: esbuild
-  version: 0.28.2
-  origversion: 0.28.2-1
-  status: newest
-  summary: An extremely fast JavaScript and CSS bundler and minifier.
+  version: 0.27.1
+  origversion: 0.27.1-r8
+  status: outdated
+  summary: Extremely fast JavaScript bundler and minifier
+  maintainers:
+    - michal@polanski.me
   licenses:
     - MIT
-- repo: kali_rolling
-  subrepo: main
-  srcname: golang-github-evanw-esbuild
-  binnames:
-    - golang-github-evanw-esbuild-dev
-    - esbuild
-    - esbuild-wasm
-  visiblename: golang-github-evanw-esbuild
-  version: 0.28.2
-  origversion: 0.28.2-1
-  status: newest
+- repo: nix_stable_24_05
+  srcname: esbuild
+  visiblename: esbuild
+  version: 0.20.2
+  origversion: null
+  status: outdated
+  summary: An extremely fast JavaScript bundler
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-    - kapouer@melix.org
-  categories:
-    - golang
+    - lars.jellema@gmail.com
+    - i@undefined.moe
+    - ivan@ludios.org
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: esbuild
@@ -143,6 +176,21 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: parrot
+  subrepo: parrot/main
+  srcname: golang-github-evanw-esbuild
+  binnames:
+    - golang-github-evanw-esbuild-dev
+    - esbuild
+  visiblename: golang-github-evanw-esbuild
+  version: 0.25.5
+  origversion: 0.25.5-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - golang
 - repo: alpine_3_23
   subrepo: community
   srcname: esbuild
@@ -182,6 +230,19 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: esbuild
+  binname: esbuild-doc
+  visiblename: esbuild-doc
+  version: 0.27.1
+  origversion: 0.27.1-r8
+  status: outdated
+  summary: Extremely fast JavaScript bundler and minifier (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: esbuild
@@ -214,9 +275,9 @@
     - esbuild
     - esbuild-debuginfo
   visiblename: esbuild
-  version: 0.27.0
-  origversion: 0.27.0-alt1
-  status: outdated
+  version: 0.28.2
+  origversion: 0.28.2-alt1
+  status: newest
   summary: An extremely fast JavaScript and CSS bundler and minifier
   maintainers:
     - shaba@altlinux.org
@@ -378,22 +439,6 @@
     - foka@debian.org
   categories:
     - golang
-- repo: openmandriva_rolling
-  subrepo: main/release
-  srcname: esbuild
-  binnames:
-    - esbuild
-  visiblename: esbuild
-  version: 0.28.2
-  origversion: 0.28.2-1
-  status: newest
-  summary: Extremely fast JavaScript and CSS bundler
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
 - repo: debian_13
   subrepo: trixie/main
   srcname: golang-github-evanw-esbuild
@@ -426,6 +471,17 @@
     - kapouer@melix.org
   categories:
     - golang
+- repo: nix_stable_24_05
+  srcname: esbuild_netlify
+  visiblename: esbuild
+  version: 0.14.39
+  origversion: null
+  status: legacy
+  summary: A fork of esbuild maintained by netlify
+  maintainers:
+    - nixpkgs@roberthensing.nl
+  licenses:
+    - MIT
 - repo: debian_unstable
   subrepo: sid/main
   srcname: golang-github-evanw-esbuild
@@ -549,21 +605,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-util
-- repo: fedora_39
-  subrepo: release
-  srcname: golang-github-evanw-esbuild
-  binnames:
-    - golang-github-evanw-esbuild
-    - golang-github-evanw-esbuild-devel
-  visiblename: golang-github-evanw-esbuild
-  version: 0.17.7
-  origversion: 0.17.7-2.fc39
-  status: outdated
-  summary: Fast JavaScript bundler and minifier
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: golang-github-evanw-esbuild
@@ -579,21 +620,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: liguros_develop
-  srcname: dev-util/esbuild
-  visiblename: dev-util/esbuild
-  version: 0.27.3
-  origversion: null
-  status: outdated
-  summary: A modern, extremely fast, JavaScript and CSS bundler and minifier
-  maintainers:
-    - kangie@gentoo.org
-    - chromium@gentoo.org
-  licenses:
-    - BSD
-    - MIT
-  categories:
-    - dev-util
 - repo: fedora_41
   subrepo: release
   srcname: golang-github-evanw-esbuild
@@ -611,6 +637,19 @@
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_24_11
+  srcname: esbuild
+  visiblename: esbuild
+  version: 0.24.0
+  origversion: null
+  status: outdated
+  summary: Extremely fast JavaScript bundler
+  maintainers:
+    - lars.jellema@gmail.com
+    - i@undefined.moe
+    - ivan@ludios.org
+  licenses:
+    - MIT
 - repo: fedora_42
   subrepo: updates
   srcname: golang-github-evanw-esbuild
@@ -646,39 +685,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: liguros_develop
-  srcname: dev-util/esbuild
-  visiblename: dev-util/esbuild
-  version: 0.25.1
-  origversion: null
-  status: legacy
-  summary: A modern, extremely fast, JavaScript and CSS bundler and minifier
-  maintainers:
-    - kangie@gentoo.org
-    - chromium@gentoo.org
-  licenses:
-    - BSD
-    - MIT
-  categories:
-    - dev-util
-- repo: fedora_43
-  subrepo: updates
-  srcname: golang-github-evanw-esbuild
-  binnames:
-    - golang-github-evanw-esbuild
-    - golang-github-evanw-esbuild-devel
-    - nodejs-esbuild
-    - golang-github-evanw-esbuild-debuginfo
-    - golang-github-evanw-esbuild-debugsource
-  visiblename: golang-github-evanw-esbuild
-  version: 0.28.2
-  origversion: 0.28.2-1.fc43
-  status: newest
-  summary: Fast JavaScript bundler and minifier
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: golang-github-evanw-esbuild
@@ -696,7 +702,7 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: updates
   srcname: golang-github-evanw-esbuild
   binnames:
@@ -707,7 +713,7 @@
     - golang-github-evanw-esbuild-debugsource
   visiblename: golang-github-evanw-esbuild
   version: 0.28.2
-  origversion: 0.28.2-1.fc44
+  origversion: 0.28.2-1.fc43
   status: newest
   summary: Fast JavaScript bundler and minifier
   licenses:
@@ -727,6 +733,24 @@
   version: 0.27.2
   origversion: 0.27.2-4.fc44
   status: legacy
+  summary: Fast JavaScript bundler and minifier
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: golang-github-evanw-esbuild
+  binnames:
+    - golang-github-evanw-esbuild
+    - golang-github-evanw-esbuild-devel
+    - nodejs-esbuild
+    - golang-github-evanw-esbuild-debuginfo
+    - golang-github-evanw-esbuild-debugsource
+  visiblename: golang-github-evanw-esbuild
+  version: 0.28.2
+  origversion: 0.28.2-1.fc44
+  status: newest
   summary: Fast JavaScript bundler and minifier
   licenses:
     - MIT
@@ -791,7 +815,7 @@
   binname: esbuild
   visiblename: devel/esbuild
   version: 0.28.2
-  origversion: 0.28.2_1
+  origversion: 0.28.2_2
   status: newest
   summary: Extremely fast JavaScript bundler and minifier
   maintainers:
@@ -880,10 +904,57 @@
   origversion: null
   status: rolling
   summary: Extremely fast JavaScript bundler and minifier
+- repo: kali_rolling
+  subrepo: main
+  srcname: golang-github-evanw-esbuild
+  binnames:
+    - golang-github-evanw-esbuild-dev
+    - esbuild
+    - esbuild-wasm
+  visiblename: golang-github-evanw-esbuild
+  version: 0.28.2
+  origversion: 0.28.2-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+    - kapouer@melix.org
+  categories:
+    - golang
+- repo: liguros_develop
+  srcname: dev-util/esbuild
+  visiblename: dev-util/esbuild
+  version: 0.27.3
+  origversion: null
+  status: outdated
+  summary: A modern, extremely fast, JavaScript and CSS bundler and minifier
+  maintainers:
+    - kangie@gentoo.org
+    - chromium@gentoo.org
+  licenses:
+    - BSD
+    - MIT
+  categories:
+    - dev-util
 - repo: liguros_develop
   srcname: dev-util/esbuild
   visiblename: dev-util/esbuild
   version: 0.25.2
+  origversion: null
+  status: legacy
+  summary: A modern, extremely fast, JavaScript and CSS bundler and minifier
+  maintainers:
+    - kangie@gentoo.org
+    - chromium@gentoo.org
+  licenses:
+    - BSD
+    - MIT
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/esbuild
+  visiblename: dev-util/esbuild
+  version: 0.25.1
   origversion: null
   status: legacy
   summary: A modern, extremely fast, JavaScript and CSS bundler and minifier
@@ -976,6 +1047,17 @@
   summary: An extremely fast JavaScript and CSS bundler and minifier.
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: esbuild
+  binname: esbuild
+  visiblename: esbuild
+  version: 0.28.2
+  origversion: 0.28.2-1
+  status: newest
+  summary: An extremely fast JavaScript and CSS bundler and minifier.
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-esbuild
   binname: mingw-w64-clang-x86_64-esbuild
@@ -1006,78 +1088,6 @@
   summary: An extremely fast JavaScript and CSS bundler and minifier. (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: esbuild
-  visiblename: esbuild
-  version: 0.20.2
-  origversion: null
-  status: outdated
-  summary: An extremely fast JavaScript bundler
-  maintainers:
-    - lars.jellema@gmail.com
-    - i@undefined.moe
-    - ivan@ludios.org
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: esbuild_netlify
-  visiblename: esbuild
-  version: 0.14.39
-  origversion: null
-  status: legacy
-  summary: A fork of esbuild maintained by netlify
-  maintainers:
-    - nixpkgs@roberthensing.nl
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: esbuild
-  visiblename: esbuild
-  version: 0.24.0
-  origversion: null
-  status: outdated
-  summary: Extremely fast JavaScript bundler
-  maintainers:
-    - lars.jellema@gmail.com
-    - i@undefined.moe
-    - ivan@ludios.org
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: esbuild_netlify
-  visiblename: esbuild
-  version: 0.14.39
-  origversion: null
-  status: legacy
-  summary: Fork of esbuild maintained by netlify
-  maintainers:
-    - nixpkgs@roberthensing.nl
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: esbuild
-  visiblename: esbuild
-  version: 0.25.4
-  origversion: null
-  status: outdated
-  summary: Extremely fast JavaScript bundler
-  maintainers:
-    - lars.jellema@gmail.com
-    - i@undefined.moe
-    - ivan@ludios.org
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: esbuild_netlify
-  visiblename: esbuild
-  version: 0.14.39
-  origversion: null
-  status: legacy
-  summary: Fork of esbuild maintained by netlify
-  maintainers:
-    - nixpkgs@roberthensing.nl
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: esbuild
   visiblename: esbuild
@@ -1123,6 +1133,18 @@
   summary: Fork of esbuild maintained by netlify
   maintainers:
     - nixpkgs@roberthensing.nl
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: esbuild
+  visiblename: esbuild
+  version: 0.27.2
+  origversion: null
+  status: outdated
+  summary: Extremely fast JavaScript bundler
+  maintainers:
+    - lars.jellema@gmail.com
+    - i@undefined.moe
   licenses:
     - MIT
 - repo: nix_unstable
@@ -1165,6 +1187,22 @@
     - MIT
   categories:
     - Development/Tools
+- repo: openmandriva_rolling
+  subrepo: main/release
+  srcname: esbuild
+  binnames:
+    - esbuild
+  visiblename: esbuild
+  version: 0.28.2
+  origversion: 0.28.2-1
+  status: newest
+  summary: Extremely fast JavaScript and CSS bundler
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: esbuild
@@ -1205,24 +1243,13 @@
     - esbuild-debugsource
   visiblename: esbuild
   version: 0.25.11
-  origversion: 0.25.11-1.40
+  origversion: 0.25.11-1.41
   status: outdated
   summary: A JavaScript bundler written for speed
   licenses:
     - MIT
   categories:
     - Development/Languages/Other
-- repo: parabola
-  subrepo: extra
-  srcname: esbuild
-  binname: esbuild
-  visiblename: esbuild
-  version: 0.28.2
-  origversion: 0.28.2-1
-  status: newest
-  summary: An extremely fast JavaScript and CSS bundler and minifier.
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: golang-github-evanw-esbuild
@@ -1232,21 +1259,6 @@
   visiblename: golang-github-evanw-esbuild
   version: 0.8.39
   origversion: 0.8.39-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - golang
-- repo: parrot
-  subrepo: parrot/main
-  srcname: golang-github-evanw-esbuild
-  binnames:
-    - golang-github-evanw-esbuild-dev
-    - esbuild
-  visiblename: golang-github-evanw-esbuild
-  version: 0.25.5
-  origversion: 0.25.5-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -1272,9 +1284,9 @@
   subrepo: main
   srcname: programming/build/esbuild
   visiblename: esbuild
-  version: 0.28.1
+  version: 0.28.2
   origversion: null
-  status: outdated
+  status: newest
   summary: An extremely fast JavaScript and CSS bundler and minifier.
   maintainers:
     - admin@pisilinux.org
@@ -1299,7 +1311,7 @@
   binname: esbuild
   visiblename: www/esbuild
   version: 0.28.2
-  origversion: 0.28.2nb6
+  origversion: 0.28.2nb7
   status: newest
   summary: Fast JavaScript bundler and minifier
   maintainers:
@@ -1311,7 +1323,7 @@
   binname: esbuild
   visiblename: www/esbuild
   version: 0.28.2
-  origversion: 0.28.2nb7
+  origversion: 0.28.2nb8
   status: newest
   summary: Fast JavaScript bundler and minifier
   maintainers:
@@ -1461,21 +1473,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/universe
-  srcname: golang-github-evanw-esbuild
-  binnames:
-    - golang-github-evanw-esbuild-dev
-    - esbuild
-  visiblename: golang-github-evanw-esbuild
-  version: 0.14.11
-  origversion: 0.14.11-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - foka@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: golang-github-evanw-esbuild
   binnames:
@@ -1487,6 +1484,21 @@
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/universe
+  srcname: golang-github-evanw-esbuild
+  binnames:
+    - golang-github-evanw-esbuild-dev
+    - esbuild
+  visiblename: golang-github-evanw-esbuild
+  version: 0.14.11
+  origversion: 0.14.11-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - foka@debian.org
   categories:
     - universe/misc
@@ -1604,9 +1616,9 @@
   srcname: esbuild
   binname: esbuild
   visiblename: esbuild
-  version: 0.28.0
-  origversion: 0.28.0_2
-  status: outdated
+  version: 0.28.2
+  origversion: 0.28.2_1
+  status: newest
   summary: Extremely fast bundler for the web
   maintainers:
     - luca@lucamatei.com
