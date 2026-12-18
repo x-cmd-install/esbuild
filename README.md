@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,265 · **Forks**: 1,508 · **Open issues**: 3,996 · **Contributors**: 127
+- **Stars**: 40,268 · **Forks**: 1,509 · **Open issues**: 3,997 · **Contributors**: 127
 
 ## Totals (cumulative)
 
-- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 145 · **Closed issues**: 3384 · **Open issues**: 612 · **Commits**: 4478
+- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 145 · **Closed issues**: 3384 · **Open issues**: 613 · **Commits**: 4478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 47 | 0 | 40 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 70 | 4 | 58 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 75 | 4 | 65 | 0 |
-| last180d | 2026-06-20 | 1 | 3 | 92 | 14 | 84 | 0 |
-| 360d | 2025-12-22 | 7 | 7 | 100 | 56 | 109 | 0 |
-| last720d | 2024-12-27 | 24 | 29 | 111 | 260 | 187 | 287 |
+| 30d | 2026-11-18 | 0 | 0 | 46 | 0 | 39 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 70 | 4 | 59 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 75 | 4 | 66 | 0 |
+| last180d | 2026-06-21 | 1 | 3 | 92 | 14 | 85 | 34 |
+| 360d | 2025-12-23 | 7 | 7 | 100 | 56 | 110 | 100 |
+| last720d | 2024-12-28 | 24 | 29 | 111 | 260 | 188 | 287 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for esbuild lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:24:13Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:44:53Z._
