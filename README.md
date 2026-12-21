@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,265 · **Forks**: 1,509 · **Open issues**: 3,998 · **Contributors**: 127
+- **Stars**: 40,267 · **Forks**: 1,509 · **Open issues**: 3,998 · **Contributors**: 127
 
 ## Totals (cumulative)
 
@@ -57,31 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 48 | 0 | 39 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 73 | 4 | 60 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 78 | 4 | 67 | 0 |
-| last180d | 2026-06-23 | 1 | 3 | 95 | 14 | 86 | 34 |
-| 360d | 2025-12-25 | 7 | 7 | 103 | 56 | 110 | 100 |
-| last720d | 2024-12-30 | 24 | 29 | 114 | 258 | 188 | 287 |
-
-## Distribution status
-
-Reported by **119** distros on [repology.org](https://repology.org/project/esbuild). **42** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.28.2` | ✅ latest |
-| Debian 14 | `0.28.2` | ✅ latest |
-| Debian 13 | `0.25.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.27.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.20.1` | ⚠️ outdated |
-| Arch | `0.28.2` | ✅ latest |
-| Homebrew | `0.28.2` | ✅ latest |
-| Fedora rawhide | `0.28.2` | ✅ latest |
-| Nix unstable | `0.27.2` | ⚠️ outdated |
-| Void | `0.28.2` | ✅ latest |
-| Alpine edge | `0.27.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.28.2` | ✅ latest |
+| 30d | 2026-11-21 | 0 | 0 | 47 | 0 | 39 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 72 | 4 | 60 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 78 | 4 | 67 | 0 |
+| last180d | 2026-06-24 | 1 | 3 | 95 | 14 | 86 | 34 |
+| 360d | 2025-12-26 | 7 | 7 | 103 | 56 | 110 | 100 |
+| last720d | 2024-12-31 | 24 | 29 | 114 | 258 | 188 | 287 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for esbuild lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:02:40Z._

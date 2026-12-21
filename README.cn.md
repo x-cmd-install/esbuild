@@ -47,7 +47,7 @@ x install esbuild
 
 ## 流行度
 
-- **Star**: 40,265 · **Fork**: 1,509 · **开放 issue**: 3,998 · **贡献者**: 127
+- **Star**: 40,267 · **Fork**: 1,509 · **开放 issue**: 3,998 · **贡献者**: 127
 
 ## 累计统计
 
@@ -57,31 +57,12 @@ x install esbuild
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 48 | 0 | 39 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 73 | 4 | 60 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 78 | 4 | 67 | 0 |
-| last180d | 2026-06-23 | 1 | 3 | 95 | 14 | 86 | 34 |
-| 360d | 2025-12-25 | 7 | 7 | 103 | 56 | 110 | 100 |
-| last720d | 2024-12-30 | 24 | 29 | 114 | 258 | 188 | 287 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/esbuild) 上共有 **119** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**61** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.28.2` | ✅ latest |
-| Debian 14 | `0.28.2` | ✅ latest |
-| Debian 13 | `0.25.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.27.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.20.1` | ⚠️ outdated |
-| Arch | `0.28.2` | ✅ latest |
-| Homebrew | `0.28.2` | ✅ latest |
-| Fedora rawhide | `0.28.2` | ✅ latest |
-| Nix unstable | `0.27.2` | ⚠️ outdated |
-| Void | `0.28.2` | ✅ latest |
-| Alpine edge | `0.27.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.28.2` | ✅ latest |
+| 30d | 2026-11-21 | 0 | 0 | 47 | 0 | 39 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 72 | 4 | 60 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 78 | 4 | 67 | 0 |
+| last180d | 2026-06-24 | 1 | 3 | 95 | 14 | 86 | 34 |
+| 360d | 2025-12-26 | 7 | 7 | 103 | 56 | 110 | 100 |
+| last720d | 2024-12-31 | 24 | 29 | 114 | 258 | 188 | 287 |
 
 ## 改进这些数据
 
@@ -92,4 +73,4 @@ esbuild 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:29:45Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:02:41Z._
