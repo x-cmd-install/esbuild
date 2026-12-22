@@ -47,22 +47,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,267 · **Forks**: 1,509 · **Open issues**: 3,998 · **Contributors**: 127
+- **Stars**: 40,289 · **Forks**: 1,435 · **Open issues**: 4,000 · **Contributors**: 127
 
 ## Totals (cumulative)
 
-- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 148 · **Closed issues**: 3384 · **Open issues**: 614 · **Commits**: 4478
+- **Releases**: 315 · **Merged PRs**: 263 · **Open PRs**: 148 · **Closed issues**: 3384 · **Open issues**: 616 · **Commits**: 4478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 47 | 0 | 39 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 72 | 4 | 60 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 78 | 4 | 67 | 0 |
-| last180d | 2026-06-24 | 1 | 3 | 95 | 14 | 86 | 34 |
-| 360d | 2025-12-26 | 7 | 7 | 103 | 56 | 110 | 100 |
-| last720d | 2024-12-31 | 24 | 29 | 114 | 258 | 188 | 287 |
+| 30d | 2026-11-22 | 0 | 0 | 46 | 0 | 40 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 71 | 4 | 62 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 78 | 4 | 69 | 0 |
+| last180d | 2026-06-25 | 1 | 3 | 95 | 14 | 88 | 34 |
+| 360d | 2025-12-27 | 7 | 7 | 103 | 56 | 112 | 100 |
+| last720d | 2025-01-01 | 24 | 29 | 114 | 258 | 190 | 287 |
+
+## Distribution status
+
+Reported by **119** distros on [repology.org](https://repology.org/project/esbuild). **42** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.28.2` | ✅ latest |
+| Debian 14 | `0.28.2` | ✅ latest |
+| Debian 13 | `0.25.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.27.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.20.1` | ⚠️ outdated |
+| Arch | `0.28.2` | ✅ latest |
+| Homebrew | `0.28.2` | ✅ latest |
+| Fedora rawhide | `0.28.2` | ✅ latest |
+| Nix unstable | `0.27.2` | ⚠️ outdated |
+| Void | `0.28.2` | ✅ latest |
+| Alpine edge | `0.27.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.28.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for esbuild lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:02:40Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:06:10Z._
